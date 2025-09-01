@@ -1,0 +1,5 @@
+In this project, I worked on cleaning and preparing raw data using Microsoft Excel to ensure it was accurate, consistent, and ready for analysis. The dataset initially contained several issues such as duplicate entries, missing values, and formatting inconsistencies. I applied different data cleaning techniques to improve the quality of the dataset.
+
+The first step involved removing duplicate records to eliminate redundancy and ensure unique observations. Next, I addressed missing values by identifying incomplete fields and applying appropriate handling methods, such as filling in relevant data where possible or removing rows that could not be corrected. Additionally, I performed general data cleaning tasks, including correcting formatting issues, standardizing data types, and ensuring consistency across columns.
+
+Through these steps, the dataset was transformed into a structured and reliable format, making it suitable for further analysis and decision-making. This project highlights my ability to use Excel for data cleaning, a fundamental step in data analysis, and demonstrates attention to detail, accuracy, and data quality management.
